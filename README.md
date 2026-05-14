@@ -33,7 +33,7 @@
     </h2>
     <ul>
       <li>
-        💻 Working as a <b>Software Engineer II</b> at
+        💻 Working as a <b>Senior Software Engineer</b> at
         <a href="https://www.globalization-partners.com/" target="_blank"
           ><b>G-P (Globalization Partners)</b></a
         >.
